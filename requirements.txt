@@ -1,1 +1,6 @@
+matplotlib
+seaborn
+plotly
+pandas
+numpy
 streamlit
